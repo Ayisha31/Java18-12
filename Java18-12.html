@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java</title>
+
+</head>
+<body style="background-color: rgb(238, 134, 221);">
+    
+<h2>Task 1.Write a function to add two numbers and return the result.</h2>
+
+<script>
+function add(a, b) {
+    return a + b;
+}
+document.write(add(14, 13));
+</script>
+
+
+<h2>Task 2.Create a program that checks if a number is positive, negative, or zero.</h2>
+
+<script>
+let num = -9;
+
+if (num > 0) {
+    document.write("Positive");
+} else if (num < 0) {
+    document.write("Negative");
+} else {
+    document.write("Zero");
+}
+
+</script>
+   
+<h2>Task 3.Use a for loop to print numbers from 1 to 10. </h2>
+
+<script>
+for (let i = 1; i <= 10; i++) {
+    document.write(i);
+}
+
+</script>
+   
+
+<h2>Task 4.Use a while loop to count down from 5 to 1. </h2>
+
+
+<script>
+let i = 5;
+while (i >= 1) {
+    document.write(i);
+    i--;
+}
+
+</script>
+   
+    
+<h2>Task 5.Create an object representing a car (model, year, color), and display its properties.</h2>
+
+<script>
+let car = {
+    model: "Fortuner",
+    year: 2025,
+    color: "Blue"
+};
+
+document.write(car.model + "<br>");
+document.write(car.year + "<br>");
+document.write(car.color + "<br>");
+
+</script>
+   
+   
+<h2>Task 6.Add and remove elements from an array of fruits.</h2>
+
+<script>
+let fruits = ["Strawberry", "Apple"];
+
+fruits.push("Grapes"); 
+fruits.push("Pineapple"); 
+fruits.pop();          
+
+document.write(fruits);
+
+</script>
+   
+   
+<h2>Task 7.Write a function to check if a number is prime.</h2> 
+
+<script>
+function isPrime(num) {
+    if (num <= 1) return false;
+    for (let i = 2; i < num; i++) {
+        if (num % i === 0) return false;
+    }
+    return true;
+}
+
+document.write(isPrime(9));
+
+</script>
+   
+
+<h2>Task 8.Create a program that calculates the factorial of a number.</h2>
+
+<script>
+function factorial(n) {
+    let fact = 1;
+    for (let i = 1; i <= n; i++) {
+        fact *= i;
+    }
+    return fact;
+}
+
+document.write(factorial(4));
+
+</script>
+   
+
+    
+<h2>Task 9.Create a function that returns the largest number in an array.</h2>
+
+<script>
+function largest(arr) {
+    return Math.max(...arr);
+}
+
+document.write(largest([54, 47, 87, 2]));
+
+</script>
+   
+   
+<h2>Task 10.Create a nested object, and access inner values.</h2>
+
+<script>
+let student = {
+    name: "Syed",
+    marks: {
+        math: 95,
+        science: 98
+    }
+};
+
+document.write(student.marks.math);
+
+</script>
+   
+   
+<h2>Task 11.Use switch to display the day of the week based on a number (1–7).</h2>   
+
+<script>
+let day = 5;
+
+switch (day) {
+    case 1: document.write("Monday"); break;
+    case 2: document.write("Tuesday"); break;
+    case 3: document.write("Wednesday"); break;
+    case 4: document.write("Thursday"); break;
+    case 5: document.write("Friday"); break;
+    case 6: document.write("Saturday"); break;
+    case 7: document.write("Sunday"); break;
+    default: document.write("Invalid day");
+}
+
+</script>
+   
+
+<h2>Task 12.Use Math.random() to simulate a dice roll (1 to 6).</h2>
+
+<script>
+let dice = Math.floor(Math.random() * 6) + 1;
+document.write(dice);
+
+</script>
+   
+
+    
+
+<h2>Task 13.Create a function that reverses a string and prints it.</h2>
+
+<script>
+function reverseString(str) {
+    return str.split("").reverse().join("");
+}
+
+document.write(reverseString("vetri"));
+
+</script>
+   
+   
+<h2>Task 14.Use increment (++) and decrement (--) operators on a variable.</h2>
+
+<script>
+let x = 9;
+x++;
+document.write(x);
+
+x--;
+document.write(x);
+
+</script>
+   
+   
+<h2>Task 15.Write a program to swap two numbers using a third variable.</h2>  
+
+<script>
+let a = 10, b = 20;
+let temp;
+
+temp = a;
+a = b;
+b = temp;
+
+document.write(a, b);
+
+</script>
+   
+
+<h2>Task 16.Write a program to find the largest of 3 numbers using logical operators.</h2>
+
+<script>
+let w = 56, y = 24, z = 89;
+
+if (w >= y && w >= z)
+    document.write(w + " is largest");
+else if (y >= w && y >= z)
+    document.write(y + " is largest");
+else
+    document.write(z + " is largest");
+
+</script>
+   
+    
+<h2>Task 17.Create a calculator that supports +, -, *, /, and % operators using if-else.</h2>
+
+<script>
+let d = 54, e = 2;
+let op = "*";
+
+if (op === "+") document.write(d + e);
+else if (op === "-") document.write(d - e);
+else if (op === "*") document.write(d * e);
+else if (op === "/") document.write(d / e);
+else if (op === "%") document.write(d % e);
+else document.write("Invalid operator");
+
+</script>
+   
+   
+<h2>Task 18.Check whether a number is even or odd using modulus operator.</h2>
+
+<script>
+let numb = 8;
+
+if (numb % 2 === 0)
+    document.write("Even");
+else
+    document.write("Odd");
+
+</script>
+   
+   
+<h2>Task 19.Use ternary operator to check if age >= 18 (Eligible for vote).</h2>
+
+<script>
+let age = 15;
+
+let result = (age >= 18) ? "Eligible" : "Not Eligible";
+document.write(result);
+
+</script>
+   
+
+<h2>Task 20.Demonstrate the difference between == and === operators.</h2>
+
+<script>
+document.write(8 == "4");  
+document.write(7 === "5"); 
+
+</script>
+   
+
+    
+<h2>Task 21.Create a program to check if a number is divisible by both 3 and 5.</h2>
+
+<script>
+let n = 15;
+
+if (n % 3 === 0 && n % 5 === 0)
+    document.write("Divisible by 3 and 5");
+else
+    document.write("Not divisible");
+
+</script>
+   
+   
+<h2>Task 22.Use assignment operators (+=, -=) to modify values inside a loop.</h2>
+
+<script>
+let sum = 0;
+
+for (let i = 1; i <= 5; i++) {
+    sum += i;
+}
+document.write(sum);
+
+</script>
+   
+   
+<h2>Task 23.Find the square and cube of a number using the ** operator.</h2> 
+
+<script>
+let num1 = 5;
+
+document.write(num1 ** 2 + "<br>"); // square
+document.write(num1 ** 3); // cube
+
+</script>
+   
+
+<h2>Task 24.Check if a given year is a century year (ends with 00 and divisible by 400).</h2>
+
+<script>
+let year = 2025;
+
+if (year % 400 === 0)
+    document.write("Century Year");
+else
+    document.write("Not a Century Year");
+
+</script>
+   
+
+    
+<h2>Task 25.Write a program to check if a character is a vowel or consonant.</h2>
+
+<script>
+let ch = "v";
+
+if ("aeiouAEIOU".includes(ch))
+    document.write("Vowel");
+else
+    document.write("Consonant");
+
+</script>
+   
+   
+<h2>Task 26.Use if-else to check if a number is a multiple of 10.</h2>
+
+<script>
+let num2 = 47;
+
+if (num2 % 10 === 0)
+    document.write("Multiple of 10");
+else
+    document.write("Not multiple of 10");
+
+</script>
+   
+   
+<h2>Task 27.Compare two numbers and print the greater one.</h2>  
+
+<script>
+let p = 45, q = 18;
+
+if (p > q)
+    document.write(p + " is greater");
+else
+    document.write(q + " is greater");
+
+</script>
+   
+
+<h2>Task 28.Use switch to build a simple calculator (+, -, *, /).</h2>
+
+<script>
+let a1 = 28, b1 = 4;
+let operator = "*";
+
+switch (operator) {
+    case "+": document.write(a1 + b1); break;
+    case "-": document.write(a1 - b1); break;
+    case "*": document.write(a1 * b1); break;
+    case "/": document.write(a1 / b1); break;
+    default: document.write("Invalid");
+}
+
+</script>
+   
+
+    
+<h2>Task 29.Use ternary operator to determine if a number is negative or not.</h2>
+
+<script>
+let n1 = -98;
+
+document.write(n1 < 0 ? "Negative" : "Not Negative");
+
+</script>
+   
+   
+<h2>Task 30.Create a program to categorize age: child (<13), teen (13–19), adult (20–59), senior (60+)>. </h2>
+
+<script>
+
+
+   let age1 = 18;
+
+if (age1 < 13)
+    document.write("Child");
+else if (age1 <= 19)
+    document.write("Teen");
+else if (age1 <= 59)
+    document.write("Adult");
+else
+    document.write("Senior");
+
+   </script>
+<h2>Task 31.Check if a string is empty using if statement.</h2> 
+
+<script>
+let str = "5";
+
+if (str === "")
+    document.write("String is empty");
+else
+    document.write("Not empty");
+
+</script>
+   
+
+<h2>Task 32.Use switch to determine the number of days in a given month (by name).</h2>
+
+<script>
+let month = "March";
+
+switch (month) {
+    case "April":
+    case "June":
+    case "September":
+    case "November":
+        document.write("30 days");
+        break;
+    case "February":
+        document.write("28 or 29 days");
+        break;
+    default:
+        document.write("31 days");
+}
+
+</script>
+   
+   
+<h2>Task 33.Use if-else to check whether a triangle is valid (sum of 3 angles = 180).</h2> 
+
+<script>
+let a2 = 57, b2 = 24, c2 = 12;
+
+if (a2 + b2 + c2 === 180)
+    document.write("Valid Triangle");
+else
+    document.write("Invalid Triangle");
+
+</script>
+   
+
+<h2>Task 34.Print the first 10 multiples of 3</h2>
+
+<script>
+for (let i = 1; i <= 10; i++) {
+    document.write(3 * i);
+}
+
+</script>
+   
+<h2>Task 35.Create a countdown timer (from 10 to 1 using while loop)</h2>
+
+<script>
+let count = 10;
+
+while (count >= 1) {
+    document.write(count);
+    count--;
+}
+
+</script>
+   
+
+
+
+</body>
+</html>
